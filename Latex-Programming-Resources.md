@@ -35,15 +35,15 @@ https://en.m.wikibooks.org/wiki/LaTeX
 * **LaTeX for Administrative Work** https://www.dickimaw-books.com/latex/admin/index.shtml
 
 * **Goossens, M., et al. "The LaTeX Companion 2ed."** (Frank Mittelbach announced the 3rd Edition's release in 2022)
- - For this project the Annexes are more relevant.
+   - For this project the Annexes are more relevant.
 
 
 ## Graphics
 
-* **Graphics in LATEX using TikZ** [slidelegend.com/graphics-in-latex-using-tikz_59ba7d5b1723dd2ea98b3660.html](slidelegend.com/graphics-in-latex-using-tikz_59ba7d5b1723dd2ea98b3660.html).
+* **Graphics in LATEX using TikZ** [slidelegend.com/graphics-in-latex-using-tikz_59ba7d5b1723dd2ea98b3660.html](http://slidelegend.com/graphics-in-latex-using-tikz_59ba7d5b1723dd2ea98b3660.html).
 
 * **PGFPlots - A LaTeX Package to create normal/logarithmic plots in two and three dimensions** http://pgfplots.sourceforge.net/
-  - Contains how-to's to create plots in TeX by importing CSV files or other data files. Also https://github.com/pgf-tikz/pgf
+   - Contains how-to's to create plots in TeX by importing CSV files or other data files. Also https://github.com/pgf-tikz/pgf
 
 # Latex Programming Videos
 
