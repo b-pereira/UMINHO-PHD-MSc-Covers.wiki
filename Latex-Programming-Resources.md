@@ -28,7 +28,7 @@ https://en.m.wikibooks.org/wiki/LaTeX
 
 * **Notes On Programming in TEX** http://pgfplots.sourceforge.net/TeX-programming-notes.pdf
 
-* **TeX by Topic** [**Direct link to PDF**](bitbucket.org/VictorEijkhout/tex-by-topic-20/src/master/TeXbyTopic.pdf) | _Source:_ www.eijkhout.net/tex/tex-by-topic.html. 
+* **TeX by Topic** [**Direct link to PDF**](https://bitbucket.org/VictorEijkhout/tex-by-topic-20/src/master/TeXbyTopic.pdf) | _Source:_ www.eijkhout.net/tex/tex-by-topic.html. 
 
 * **etoolbox: e-TeX tools for LaTeX** https://www.ctan.org/tex-archive/macros/latex/contrib/etoolbox
 
@@ -43,7 +43,7 @@ https://en.m.wikibooks.org/wiki/LaTeX
 * **Graphics in LATEX using TikZ** [slidelegend.com/graphics-in-latex-using-tikz_59ba7d5b1723dd2ea98b3660.html](slidelegend.com/graphics-in-latex-using-tikz_59ba7d5b1723dd2ea98b3660.html).
 
 * **PGFPlots - A LaTeX Package to create normal/logarithmic plots in two and three dimensions** http://pgfplots.sourceforge.net/
-  - Contains how to create plots in TeX by importing CSV files or other data files. Also https://github.com/pgf-tikz/pgf
+  - Contains how-to's to create plots in TeX by importing CSV files or other data files. Also https://github.com/pgf-tikz/pgf
 
 # Latex Programming Videos
 
