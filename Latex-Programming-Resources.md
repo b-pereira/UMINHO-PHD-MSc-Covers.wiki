@@ -40,7 +40,7 @@ https://en.m.wikibooks.org/wiki/LaTeX
 
 ## Graphics
 
-* **Graphics in LATEX using TikZ** [slidelegend.com/graphics-in-latex-using-tikz_59ba7d5b1723dd2ea98b3660.html](http://slidelegend.com/graphics-in-latex-using-tikz_59ba7d5b1723dd2ea98b3660.html).
+* **Graphics in LATEX using TikZ** https://www.tug.org/TUGboat/tb29-1/tb91walczak.pdf
 
 * **PGFPlots - A LaTeX Package to create normal/logarithmic plots in two and three dimensions** http://pgfplots.sourceforge.net/
    - Contains how-to's to create plots in TeX by importing CSV files or other data files. Also https://github.com/pgf-tikz/pgf
