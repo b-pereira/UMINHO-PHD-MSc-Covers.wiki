@@ -28,7 +28,7 @@ https://en.m.wikibooks.org/wiki/LaTeX
 
 * **Notes On Programming in TEX** http://pgfplots.sourceforge.net/TeX-programming-notes.pdf
 
-* **TeX by Topic** [**Direct link to PDF**](https://bitbucket.org/VictorEijkhout/tex-by-topic-20/src/master/TeXbyTopic.pdf) | _Source:_ www.eijkhout.net/tex/tex-by-topic.html. 
+* **TeX by Topic** [**Direct link to PDF**](https://bitbucket.org/VictorEijkhout/tex-by-topic-20/raw/3396f174760d6083a2b5bc3d0f741487bb441004/TeXbyTopic.pdf) | _Source:_ www.eijkhout.net/tex/tex-by-topic.html. 
 
 * **etoolbox: e-TeX tools for LaTeX** https://www.ctan.org/tex-archive/macros/latex/contrib/etoolbox
 
