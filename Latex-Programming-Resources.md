@@ -16,7 +16,7 @@ https://en.m.wikibooks.org/wiki/LaTeX
 ## Advanced
 
 * **Minutes in Less Than Hours: Using LaTeX Resources** [**Direct link to PDF**](http://tutex.tug.org/pracjourn/2005-4/hefferon/hefferon.pdf)
-| _Source:_ [tutex.tug.org/pracjourn/2005-4/hefferon](tutex.tug.org/pracjourn/2005-4/hefferon).  
+| _Source:_ [tutex.tug.org/pracjourn/2005-4/hefferon](http://tutex.tug.org/pracjourn/2005-4/hefferon).  
 
 * **How to develop your own document class - our experience** https://www.tug.org/TUGboat/tb29-3/tb93mansfield.pdf
 
